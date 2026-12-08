@@ -1,7 +1,7 @@
 # Analyse de performance de la page `/carousel` (Galaxie Boissières)
 
 > Contrôle 1 - Optimisation des performances web - YNOV 2026-2027
-> Auteur : _NOM Prénom - Classe_ (à compléter)
+> Auteur : BOUHAIC Bilel - M2 Dev FullStack
 
 ## Sommaire
 
